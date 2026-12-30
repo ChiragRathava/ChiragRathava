@@ -1,13 +1,10 @@
 # Hi there, I'm Chirag Rathava! 👋
 
 ## 🚀 About Me
-- 🔭 I'm currently working on **Selenium Automation**, **API Testing**, and **Core Java Projects**
-- 🌱 I'm currently learning **Advanced Test Automation Frameworks**, **API Automation**, and **Selenium Best Practices**
-- 👯 I'm looking to collaborate on **Test Automation Projects**, **Selenium Frameworks**, and **API Testing**
-- 👨‍💻 All of my projects are available at [https://github.com/ChiragRathava](https://github.com/ChiragRathava)
+- 🔭 I'm currently working on **Selenium WebDriver automation using Java, Cucumber, TestNG, and API Testing**.
+- 🌱 I'm strengthening my skills in Java, Selenium automation, BDD with Cucumber, and API testing.
+- 👯 I'm open to collaborating on Java-based test automation and API testing projects.
 - 💬 Ask me about **Java**, **Selenium WebDriver**, **API Testing**, **Test Automation**, **TestNG**, **REST Assured**
-- 📫 How to reach me: [Email](mailto:rathavachirag29@gmail.com)
-- 📄 Know about my experiences: [LinkedIn](https://www.linkedin.com/in/rathava-chirag)
 - ⚡ Fun fact: **I love automating repetitive tasks and making testing more efficient!**
 
 ## 🛠️ Tech Stack & Tools
@@ -62,10 +59,8 @@
 - **Key Features**: Beginner to advanced Selenium concepts
 
 ## 🎯 Current Focus
-- Building robust test automation frameworks
-- Exploring advanced API testing techniques
-- Contributing to open-source testing tools
-- Learning modern testing practices and tools
+- Automating web application tests with Selenium, Java and Cucumber
+- Testing APIs with Postman
 
 <!--## 📈 Activity Graph
 ![Chirag's github activity graph](https://activity-graph.herokuapp.com/graph?username=ChiragRathava&theme=react-dark)
@@ -76,7 +71,7 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rathavachirag29@gmail.com)
 
 ## 💡 Quote
-> "Quality is not an act, it is a habit." - Aristotle
+> "We are what we repeatedly do. Excellence, then, is not an act, but a habit."
 
 ---
 ⭐️ From [ChiragRathava](https://github.com/ChiragRathava)
